@@ -99,29 +99,119 @@ MongoDB is used to store:
 
 ## 📸 Screenshots
 
-<img width="1042" height="822" alt="image" src="https://github.com/user-attachments/assets/b18cad48-8f13-4080-bb7d-93c4588a551b" />
+This section presents the visual output of the **Vastraa Online Clothing Store** application. The screenshots demonstrate the working user interface, navigation flow, shopping experience, cart management, and order processing within the system. Each interface is designed to be clean, modern, and user-friendly.
 
-<img width="1036" height="833" alt="image" src="https://github.com/user-attachments/assets/06451880-1a26-4a39-97d8-1ae6614821c1" />
+---
 
-<img width="1039" height="693" alt="image" src="https://github.com/user-attachments/assets/72cf7b8f-8878-403b-95b6-1943b2543b14" />
+### 🏠 1. Homepage
 
-<img width="1057" height="531" alt="image" src="https://github.com/user-attachments/assets/d046e412-fbe4-4a9e-a3a0-b9ab6c284d85" />
+The homepage serves as the entry point of the application. It highlights latest arrivals, best-selling products, and key features like easy exchange, return policy, and customer support.
 
-<img width="1054" height="785" alt="image" src="https://github.com/user-attachments/assets/37a631da-e591-4cff-9a2d-41609d84eda4" />
+<img src="screenshots/homepage.png" width="700"/>
 
-<img width="1074" height="632" alt="image" src="https://github.com/user-attachments/assets/0aa7d046-1f08-4324-b427-06ef4675af3e" />
+<br><br>
 
-<img width="963" height="519" alt="image" src="https://github.com/user-attachments/assets/1fa92249-1301-4914-8324-98f32ad0acf5" />
+---
 
-<img width="924" height="369" alt="image" src="https://github.com/user-attachments/assets/5b7f46d8-0c2d-4851-ac03-8573b9f7c025" />
+### 🛍️ 2. Product Collection Page
 
-<img width="987" height="521" alt="image" src="https://github.com/user-attachments/assets/beb9744d-be82-4975-86a0-acc2b9cba523" />
+Displays all available products with filtering options such as category and type. Users can browse items in a structured grid layout.
 
-<img width="1059" height="896" alt="image" src="https://github.com/user-attachments/assets/620d0414-152f-4d2d-9823-44ea3ab9cd1b" />
+<img src="screenshots/collection.png" width="700"/>
 
-<img width="1062" height="676" alt="image" src="https://github.com/user-attachments/assets/1761d769-5773-4690-b97c-332d1e32c0ed" />
+<br><br>
 
+---
 
+### 🧾 3. Product Details & Cart Page
+
+Shows detailed product information and selected items in the cart. Users can update quantity, size, or remove products before checkout.
+
+<img src="screenshots/cart.png" width="700"/>
+
+<br><br>
+
+---
+
+### 💳 4. Checkout Page
+
+Collects delivery details and allows users to choose payment methods like Stripe, Razorpay, or Cash on Delivery.
+
+<img src="screenshots/checkout.png" width="700"/>
+
+<br><br>
+
+---
+
+### 📦 5. My Orders Page
+
+Displays all user orders with details like product info, order status, and tracking option.
+
+<img src="screenshots/orders.png" width="700"/>
+
+<br><br>
+
+---
+
+### ℹ️ 6. About Us Page
+
+Provides information about the brand, mission, and product quality.
+
+<img src="screenshots/about.png" width="700"/>
+
+<br><br>
+
+---
+
+### 🔐 7. Sign-Up Page
+
+Allows users to register with basic details and access their account securely.
+
+<img src="screenshots/signup.png" width="700"/>
+
+<br><br>
+
+---
+
+## 🛠️ Admin Panel
+
+### 🔑 1. Admin Login
+
+Secure login interface for administrators.
+
+<img src="screenshots/admin-login.png" width="700"/>
+
+<br><br>
+
+---
+
+### ➕ 2. Add Product Page
+
+Admins can add new products with details like name, category, price, and images.
+
+<img src="screenshots/add-product.png" width="700"/>
+
+<br><br>
+
+---
+
+### 📋 3. Product List Page
+
+Displays all products with options to manage or delete items.
+
+<img src="screenshots/product-list.png" width="700"/>
+
+<br><br>
+
+---
+
+### 📦 4. Orders Management Page
+
+Shows all customer orders with status tracking and management options.
+
+<img src="screenshots/admin-orders.png" width="700"/>
+
+<br><br>
 
 ---
 
