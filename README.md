@@ -107,7 +107,8 @@ This section presents the visual output of the **Vastraa Online Clothing Store**
 
 The homepage serves as the entry point of the application. It highlights latest arrivals, best-selling products, and key features like easy exchange, return policy, and customer support.
 
-<img src="screenshots/homepage.png" width="700"/>
+<img width="1042" height="822" alt="image" src="https://github.com/user-attachments/assets/86a3c2ec-54fa-44ce-96e4-a2b7e02a0127" />
+
 
 <br><br>
 
@@ -117,7 +118,8 @@ The homepage serves as the entry point of the application. It highlights latest 
 
 Displays all available products with filtering options such as category and type. Users can browse items in a structured grid layout.
 
-<img src="screenshots/collection.png" width="700"/>
+<img width="1036" height="833" alt="image" src="https://github.com/user-attachments/assets/348d9539-bfe6-4d74-a1d1-cdb0b9a8519e" />
+
 
 <br><br>
 
@@ -127,7 +129,8 @@ Displays all available products with filtering options such as category and type
 
 Shows detailed product information and selected items in the cart. Users can update quantity, size, or remove products before checkout.
 
-<img src="screenshots/cart.png" width="700"/>
+<img width="1039" height="693" alt="image" src="https://github.com/user-attachments/assets/a540fa05-6ca2-4b82-9221-f62c964512a9" />
+
 
 <br><br>
 
@@ -137,7 +140,8 @@ Shows detailed product information and selected items in the cart. Users can upd
 
 Collects delivery details and allows users to choose payment methods like Stripe, Razorpay, or Cash on Delivery.
 
-<img src="screenshots/checkout.png" width="700"/>
+<img width="1057" height="531" alt="image" src="https://github.com/user-attachments/assets/f7031181-4f3c-481e-86f9-6167d965eea5" />
+
 
 <br><br>
 
@@ -147,7 +151,8 @@ Collects delivery details and allows users to choose payment methods like Stripe
 
 Displays all user orders with details like product info, order status, and tracking option.
 
-<img src="screenshots/orders.png" width="700"/>
+<img width="1054" height="785" alt="image" src="https://github.com/user-attachments/assets/08b67f9d-f4da-4b35-b501-f3bd57d9b6c9" />
+
 
 <br><br>
 
@@ -157,7 +162,8 @@ Displays all user orders with details like product info, order status, and track
 
 Provides information about the brand, mission, and product quality.
 
-<img src="screenshots/about.png" width="700"/>
+<img width="1074" height="632" alt="image" src="https://github.com/user-attachments/assets/af37fb59-6c20-4d9e-be2a-4287171db319" />
+
 
 <br><br>
 
@@ -167,7 +173,8 @@ Provides information about the brand, mission, and product quality.
 
 Allows users to register with basic details and access their account securely.
 
-<img src="screenshots/signup.png" width="700"/>
+<img width="963" height="519" alt="image" src="https://github.com/user-attachments/assets/0d4b7765-be44-406c-a3bc-8fe831db82cd" />
+
 
 <br><br>
 
@@ -179,7 +186,8 @@ Allows users to register with basic details and access their account securely.
 
 Secure login interface for administrators.
 
-<img src="screenshots/admin-login.png" width="700"/>
+<img width="924" height="369" alt="image" src="https://github.com/user-attachments/assets/5064e240-793d-4457-a9ef-4492b3d45a4e" />
+
 
 <br><br>
 
@@ -189,7 +197,8 @@ Secure login interface for administrators.
 
 Admins can add new products with details like name, category, price, and images.
 
-<img src="screenshots/add-product.png" width="700"/>
+<img width="987" height="521" alt="image" src="https://github.com/user-attachments/assets/19cf037b-7b3b-4ffc-bacb-abf2a3c34b55" />
+
 
 <br><br>
 
@@ -199,7 +208,8 @@ Admins can add new products with details like name, category, price, and images.
 
 Displays all products with options to manage or delete items.
 
-<img src="screenshots/product-list.png" width="700"/>
+<img width="1059" height="896" alt="image" src="https://github.com/user-attachments/assets/d9be8cb0-5fbf-46dc-b4c0-28beeae5e958" />
+
 
 <br><br>
 
@@ -209,7 +219,8 @@ Displays all products with options to manage or delete items.
 
 Shows all customer orders with status tracking and management options.
 
-<img src="screenshots/admin-orders.png" width="700"/>
+<img width="1062" height="676" alt="image" src="https://github.com/user-attachments/assets/91d95de5-956d-4e18-9da6-e523c3703d78" />
+
 
 <br><br>
 
